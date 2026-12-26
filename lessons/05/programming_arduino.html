@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>5. Programming Arduino &mdash; BE/EE/MedE 189 a  documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
       <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=b25f5b7c" />
@@ -16,13 +16,13 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
-      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
       <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../_static/copybutton.js?v=f281be69"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
       <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
@@ -326,11 +326,11 @@ static arrays. Unforeseen problems, such as memory fragmentation, can rear their
 <h4>The String class<a class="headerlink" href="#The-String-class" title="Link to this heading"></a></h4>
 <p>While I gave a warning about using C++’s object orientation, the core libraries have some handy classes that you can make use of. The <code class="docutils literal notranslate"><span class="pre">String</span></code> class is particularly useful.</p>
 <p>To construct a <code class="docutils literal notranslate"><span class="pre">String</span></code> instance, you use <code class="docutils literal notranslate"><span class="pre">String()</span></code> as a function. You have to make sure to declare your variable to be of a <code class="docutils literal notranslate"><span class="pre">String</span></code> type.</p>
-<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">&quot;Hello, world.&quot;</span><span class="p">);</span>
+<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="p">);</span>
 </pre></div>
 </div>
 <p>The variable <code class="docutils literal notranslate"><span class="pre">myString</span></code> now has many methods to use. Here are a few:</p>
-<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">&quot;Hello, world.&quot;</span><span class="p">);</span>
+<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="p">);</span>
 
 <span class="c1">// Gives 13</span>
 <span class="kr">int</span><span class="w"> </span><span class="n">lenString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">myString</span><span class="p">.</span><span class="n">length</span><span class="p">();</span>
@@ -339,17 +339,17 @@ static arrays. Unforeseen problems, such as memory fragmentation, can rear their
 <span class="n">myString</span><span class="p">.</span><span class="n">toUpperCase</span><span class="p">();</span>
 
 <span class="c1">// Gives 5</span>
-<span class="kr">int</span><span class="w"> </span><span class="n">commaIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">myString</span><span class="p">.</span><span class="n">indexOf</span><span class="p">(</span><span class="sc">&#39;,&#39;</span><span class="p">);</span>
+<span class="kr">int</span><span class="w"> </span><span class="n">commaIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">myString</span><span class="p">.</span><span class="n">indexOf</span><span class="p">(</span><span class="sc">','</span><span class="p">);</span>
 </pre></div>
 </div>
 <p>You can also use operators with the string.</p>
-<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">&quot;Hello, world.&quot;</span><span class="p">);</span>
+<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="p">);</span>
 
 <span class="c1">// You can use + to concatenate with instantiating</span>
-<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">&quot;Hello, world.&quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">&quot; Pleased to meet you.&quot;</span><span class="p">);</span>
+<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">);</span>
 
 <span class="c1">// Or after instantiation</span>
-<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="n">myString</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">&quot; Pleased to meet you.&quot;</span><span class="p">);</span>
+<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="n">myString</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">);</span>
 </pre></div>
 </div>
 <p>You can also convert a number to a string, and a string to a number.</p>
@@ -360,7 +360,7 @@ static arrays. Unforeseen problems, such as memory fragmentation, can rear their
 <span class="kr">int</span><span class="w"> </span><span class="n">favoriteInt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">intAsString</span><span class="p">.</span><span class="n">toInt</span><span class="p">();</span>
 
 <span class="c1">// If you convert a float, the second argument is how many decimal places to keep.</span>
-<span class="c1">// This gives &quot;3.14&quot;.</span>
+<span class="c1">// This gives "3.14".</span>
 <span class="kr">String</span><span class="w"> </span><span class="n">floatAsString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="mf">3.14159</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
 
 <span class="c1">// You can convert back to a float. This will give 3.14.</span>
@@ -376,7 +376,7 @@ static arrays. Unforeseen problems, such as memory fragmentation, can rear their
 <div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">int</span><span class="w"> </span><span class="n">myInt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">176</span><span class="p">;</span>
 <span class="kr">float</span><span class="w"> </span><span class="n">myFloat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.718</span><span class="p">;</span>
 
-<span class="c1">// Convert an int to a byte. Be sure it&#39;s ≤ 255</span>
+<span class="c1">// Convert an int to a byte. Be sure it's ≤ 255</span>
 <span class="kr">byte</span><span class="w"> </span><span class="n">intAsByte</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="kr">byte</span><span class="p">)</span><span class="w"> </span><span class="n">myInt</span><span class="p">;</span>
 
 <span class="c1">// Convert an int to a float</span>
@@ -527,7 +527,7 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
 <span class="w">  </span><span class="c1">// Expressions that are evaluated in the case of true for another expression</span>
 <span class="p">}</span>
 <span class="k">else</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// Expressions that are evaluated in the case of falses for all if&#39;s</span>
+<span class="w">  </span><span class="c1">// Expressions that are evaluated in the case of falses for all if's</span>
 <span class="p">}</span>
 </pre></div>
 </div>
@@ -537,14 +537,14 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
 <h3>switch cases<a class="headerlink" href="#switch-cases" title="Link to this heading"></a></h3>
 <p>We can also use <strong>switch-cases</strong> as conditionals. Let’s say we have a <code class="docutils literal notranslate"><span class="pre">char</span></code> variable called <code class="docutils literal notranslate"><span class="pre">var</span></code> that can take on 26 values, <code class="docutils literal notranslate"><span class="pre">'A'</span></code>, <code class="docutils literal notranslate"><span class="pre">'B'</span></code>, <code class="docutils literal notranslate"><span class="pre">'C'</span></code>, etc. We want to do specific tasks when the value is <code class="docutils literal notranslate"><span class="pre">'A'</span></code>, <code class="docutils literal notranslate"><span class="pre">'B'</span></code>, or <code class="docutils literal notranslate"><span class="pre">'C'</span></code>, and a different task if it is any other letter. A switch-case accomplishes this.</p>
 <div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="k">switch</span><span class="p">(</span><span class="n">var</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">&#39;A&#39;</span><span class="p">:</span>
-<span class="w">    </span><span class="c1">// Do what I want for &#39;A&#39;</span>
+<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">'A'</span><span class="p">:</span>
+<span class="w">    </span><span class="c1">// Do what I want for 'A'</span>
 <span class="w">    </span><span class="k">break</span><span class="p">;</span>
-<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">&#39;B&#39;</span><span class="p">:</span>
-<span class="w">    </span><span class="c1">// Do what I want for &#39;B&#39;</span>
+<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">'B'</span><span class="p">:</span>
+<span class="w">    </span><span class="c1">// Do what I want for 'B'</span>
 <span class="w">    </span><span class="k">break</span><span class="p">;</span>
-<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">&#39;C&#39;</span><span class="p">:</span>
-<span class="w">    </span><span class="c1">// Do what I want for &#39;B&#39;</span>
+<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="sc">'C'</span><span class="p">:</span>
+<span class="w">    </span><span class="c1">// Do what I want for 'B'</span>
 <span class="w">    </span><span class="k">break</span><span class="p">;</span>
 <span class="w">  </span><span class="k">default</span><span class="o">:</span>
 <span class="w">    </span><span class="c1">// Whatever I want to do for the others</span>
@@ -559,14 +559,14 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
 <li><p>You can omit the <code class="docutils literal notranslate"><span class="pre">default</span></code> case if you like.</p></li>
 <li><p>The above will give the same result as:</p></li>
 </ol>
-<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">&#39;A&#39;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// Do what I want for &#39;A&#39;</span>
+<div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'A'</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c1">// Do what I want for 'A'</span>
 <span class="p">}</span>
-<span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">&#39;B&#39;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// Do what I want for &#39;B&#39;</span>
+<span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'B'</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c1">// Do what I want for 'B'</span>
 <span class="p">}</span>
-<span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w">  </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">&#39;C&#39;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// Do what I want for &#39;C&#39;</span>
+<span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w">  </span><span class="p">(</span><span class="n">var</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">'C'</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c1">// Do what I want for 'C'</span>
 <span class="p">}</span>
 <span class="k">else</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="c1">// Whatever I want to do for the others</span>
@@ -672,7 +672,7 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
 <p>And here is another function that give the sum or an array of integers.</p>
 <div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">int</span><span class="w"> </span><span class="nf">intSum</span><span class="p">(</span><span class="kr">int</span><span class="w"> </span><span class="n">ar</span><span class="p">[],</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">lenArray</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="cm">/*</span>
-<span class="cm">   * Compute the sum of an array of integers. Doesn&#39;t check</span>
+<span class="cm">   * Compute the sum of an array of integers. Doesn't check</span>
 <span class="cm">   * if the sum overruns the maximum value of an int.</span>
 <span class="cm">   */</span>
 <span class="w">  </span><span class="kr">int</span><span class="w"> </span><span class="n">sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
@@ -714,11 +714,11 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
 
   <div role="contentinfo">
     <p>
-      <span class="lastupdated">Last updated on Apr 02, 2026.
+      <span class="lastupdated">Last updated on Dec 26, 2026.
       </span></p>
   </div>
 
-   <jinja2.runtime.BlockReference object at 0x0000014B302EB7E0> 
+   <jinja2.runtime.BlockReference object at 0x000001A10B4A0F30> 
 
 <p>© 2020–2025 Justin Bois. With the exception of pasted graphics, where the source is noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution License CC-BY 4.0</a>. All code contained herein is licensed under an <a rel="license" href="https://opensource.org/licenses/MIT">MIT license</a>.</p>
 

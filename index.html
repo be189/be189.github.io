@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BE/EE/MedE 189a: Design and Construction of Biodevices &mdash; BE/EE/MedE 189 a  documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=fa44fd50" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
       <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b25f5b7c" />
@@ -16,11 +16,13 @@
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="_static/doctools.js?v=fd6eb6e6"></script>
-      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/doctools.js?v=9a2dae69"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="_static/copybutton.js?v=f281be69"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+      <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -158,8 +160,8 @@
 <section id="useful-links">
 <h2>Useful links<a class="headerlink" href="#useful-links" title="Link to this heading"></a></h2>
 <ul class="simple">
-<li><p><a class="reference external" href="https://edstem.org/us/courses/97552/discussion/">Course Ed page</a> (used for course communications)</p></li>
-<li><p><a class="reference external" href="https://www.gradescope.com/courses/1290833">Course gradescope page</a> (used for assignment submission)</p></li>
+<li><p>Course Ed page: To be created (used for course communications)</p></li>
+<li><p>Course gradescope page: To be created (used for assignment submission)</p></li>
 <li><p><a class="reference internal" href="resources.html#software"><span class="std std-ref">References and resources</span></a></p></li>
 </ul>
 </section>
@@ -169,18 +171,14 @@
 <li><p>Instructor</p>
 <blockquote>
 <div><ul class="simple">
-<li><p><a class="reference external" href="mailto:drussell&#37;&#52;&#48;caltech&#46;edu">Damon Russell</a> | OH Saturday 12-1 pm</p></li>
+<li><p><a class="reference external" href="mailto:drussell&#37;&#52;&#48;caltech&#46;edu">Damon Russell</a> | OH TBD</p></li>
 </ul>
 </div></blockquote>
 </li>
 <li><p>TAs</p>
 <blockquote>
 <div><ul class="simple">
-<li><p><a class="reference external" href="mailto:ixu2&#37;&#52;&#48;caltech&#46;edu">Isabel Xu</a> | OH Tuesday 8-9 pm</p></li>
-<li><p><a class="reference external" href="mailto:achi&#37;&#52;&#48;caltech&#46;edu">Alan Chi</a> | OH Wednesday 5-6 pm and Thursday 4-5 pm</p></li>
-<li><p><a class="reference external" href="mailto:ladeli&#37;&#52;&#48;caltech&#46;edu">Layla Adeli</a> | OH Monday 8-9 pm</p></li>
-<li><p><a class="reference external" href="mailto:cpeng2&#37;&#52;&#48;caltech&#46;edu">Chengyuan Peng</a></p></li>
-<li><p><a class="reference external" href="mailto:yaohuang&#37;&#52;&#48;caltech&#46;edu">Yao Huang</a></p></li>
+<li><p><a class="reference external" href="mailto:ladeli&#37;&#52;&#48;caltech&#46;edu">Layla Adeli</a> (head TA) | OH TBD</p></li>
 </ul>
 </div></blockquote>
 </li>
@@ -275,6 +273,8 @@
 <section id="previous-editions-of-the-course">
 <h2>Previous editions of the course<a class="headerlink" href="#previous-editions-of-the-course" title="Link to this heading"></a></h2>
 <ul class="simple">
+<li><p><a class="reference external" href="https://be189.github.io/2026_spring/">Spring 2026</a></p></li>
+<li><p>Fall 2025 (site not archived)</p></li>
 <li><p><a class="reference external" href="http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2025_spring/">Spring 2025</a></p></li>
 <li><p><a class="reference external" href="http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2024_fall/">Fall 2024</a></p></li>
 <li><p><a class="reference external" href="http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2024_spring/">Spring 2024</a></p></li>
@@ -300,11 +300,11 @@
 
   <div role="contentinfo">
     <p>
-      <span class="lastupdated">Last updated on Apr 02, 2026.
+      <span class="lastupdated">Last updated on Dec 26, 2026.
       </span></p>
   </div>
 
-   <jinja2.runtime.BlockReference object at 0x0000014B2F6DD940> 
+   <jinja2.runtime.BlockReference object at 0x000001A10B19AC10> 
 
 <p>© 2020–2025 Justin Bois. With the exception of pasted graphics, where the source is noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution License CC-BY 4.0</a>. All code contained herein is licensed under an <a rel="license" href="https://opensource.org/licenses/MIT">MIT license</a>.</p>
 

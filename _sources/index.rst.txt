@@ -9,9 +9,9 @@ Students are responsible for reading the :ref:`course policies<Policies>`.
 Useful links
 -------------
 
-- `Course Ed page <https://edstem.org/us/courses/97552/discussion/>`_ (used for course communications)
+- Course Ed page: To be created (used for course communications)
 
-- `Course gradescope page <https://www.gradescope.com/courses/1290833>`_ (used for assignment submission)
+- Course gradescope page: To be created (used for assignment submission)
 
 - :ref:`References and resources<Software>`
 
@@ -22,17 +22,11 @@ People
 
 - Instructor
 
-   + `Damon Russell <mailto:drussell@caltech.edu>`_ | OH Saturday 12-1 pm
+   + `Damon Russell <mailto:drussell@caltech.edu>`_ | OH TBD
 
 - TAs
 
-   + `Isabel Xu <mailto:ixu2@caltech.edu>`_ | OH Tuesday 8-9 pm
-   + `Alan Chi <mailto:achi@caltech.edu>`_ | OH Wednesday 5-6 pm and Thursday 4-5 pm
-   + `Layla Adeli <mailto:ladeli@caltech.edu>`_ | OH Monday 8-9 pm
-   + `Chengyuan Peng <mailto:cpeng2@caltech.edu>`_ 
-   + `Yao Huang <mailto:yaohuang@caltech.edu>`_ 
-   
-
+   + `Layla Adeli <mailto:ladeli@caltech.edu>`_ (head TA) | OH TBD
 
 
 .. toctree::
@@ -118,6 +112,8 @@ People
 Previous editions of the course
 ------------------------------- 
 
+- `Spring 2026 <https://be189.github.io/2026_spring/>`_
+- Fall 2025 (site not archived)
 - `Spring 2025 <http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2025_spring/>`_
 - `Fall 2024 <http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2024_fall/>`_
 - `Spring 2024 <http://be189.caltech.edu.s3-website-us-west-2.amazonaws.com/2024_spring/>`_
