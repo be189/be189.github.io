@@ -346,10 +346,10 @@ static arrays. Unforeseen problems, such as memory fragmentation, can rear their
 <div class="highlight-arduino notranslate"><div class="highlight"><pre><span></span><span class="kr">String</span><span class="w"> </span><span class="n">myString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="p">);</span>
 
 <span class="c1">// You can use + to concatenate with instantiating</span>
-<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">);</span>
+<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="s">"Hello, world."</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">;</span>
 
 <span class="c1">// Or after instantiation</span>
-<span class="kr">String</span><span class="w"> </span><span class="n">greeting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="n">myString</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">);</span>
+<span class="kr">String</span><span class="w"> </span><span class="n">greeting2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">String</span><span class="p">(</span><span class="n">myString</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" Pleased to meet you."</span><span class="p">);</span>
 </pre></div>
 </div>
 <p>You can also convert a number to a string, and a string to a number.</p>
@@ -718,7 +718,7 @@ representation of <code class="docutils literal notranslate"><span class="pre">1
       </span></p>
   </div>
 
-   <jinja2.runtime.BlockReference object at 0x0000020C0C760EC0> 
+   <jinja2.runtime.BlockReference object at 0x0000023F8C990F30> 
 
 <p>© 2020–2025 Justin Bois. With the exception of pasted graphics, where the source is noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution License CC-BY 4.0</a>. All code contained herein is licensed under an <a rel="license" href="https://opensource.org/licenses/MIT">MIT license</a>.</p>
 
