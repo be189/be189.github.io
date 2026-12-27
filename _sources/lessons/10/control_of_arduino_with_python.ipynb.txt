@@ -531,12 +531,14 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "CPython 3.8.5\n",
-      "IPython 7.18.1\n",
+      "Python implementation: CPython\n",
+      "Python version       : 3.14.11\n",
+      "IPython version      : 9.17.1\n",
       "\n",
-      "serial 3.4\n",
-      "panel 0.9.7\n",
-      "jupyterlab 2.2.6\n"
+      "serial    : 3.5\n",
+      "panel     : 1.11.2\n",
+      "jupyterlab: 4.6.7\n",
+      "\n"
      ]
     }
    ],

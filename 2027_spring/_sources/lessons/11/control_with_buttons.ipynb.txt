@@ -726,13 +726,13 @@
      "output_type": "stream",
      "text": [
       "Python implementation: CPython\n",
-      "Python version       : 3.9.13\n",
-      "IPython version      : 8.4.0\n",
+      "Python version       : 3.14.11\n",
+      "IPython version      : 9.17.1\n",
       "\n",
       "serial    : 3.5\n",
-      "bokeh     : 2.4.3\n",
-      "panel     : 0.13.1\n",
-      "jupyterlab: 3.4.4\n",
+      "bokeh     : 3.10.2\n",
+      "panel     : 1.11.2\n",
+      "jupyterlab: 4.6.7\n",
       "\n"
      ]
     }

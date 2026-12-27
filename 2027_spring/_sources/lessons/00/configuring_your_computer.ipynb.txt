@@ -588,12 +588,12 @@
      "output_type": "stream",
      "text": [
       "Python implementation: CPython\n",
-      "Python version       : 3.11.4\n",
-      "IPython version      : 8.12.2\n",
+      "Python version       : 3.14.11\n",
+      "IPython version      : 9.17.1\n",
       "\n",
-      "numpy     : 1.24.3\n",
-      "bokeh     : 3.2.1\n",
-      "jupyterlab: 4.0.5\n",
+      "numpy     : 2.5.5\n",
+      "bokeh     : 3.10.2\n",
+      "jupyterlab: 4.6.7\n",
       "\n"
      ]
     }

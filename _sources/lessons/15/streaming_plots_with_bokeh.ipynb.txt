@@ -499,7 +499,7 @@
     "    voltage = []\n",
     "\n",
     "    # Separate independent time/voltage measurements\n",
-    "    pattern = re.compile(b\"\\d+|,\")\n",
+    "    pattern = re.compile(rb\"\\d+|,\")\n",
     "    raw_list = [\n",
     "        b\"\".join(pattern.findall(raw)).decode() \n",
     "        for raw in read.split(b\"\\r\\n\")\n",
@@ -1073,14 +1073,16 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "CPython 3.8.5\n",
-      "IPython 7.18.1\n",
+      "Python implementation: CPython\n",
+      "Python version       : 3.14.11\n",
+      "IPython version      : 9.17.1\n",
       "\n",
-      "numpy 1.19.1\n",
-      "pandas 1.1.3\n",
-      "serial 3.4\n",
-      "bokeh 2.2.1\n",
-      "jupyterlab 2.2.6\n"
+      "numpy     : 2.5.5\n",
+      "pandas    : 3.1.0\n",
+      "serial    : 3.5\n",
+      "bokeh     : 3.10.2\n",
+      "jupyterlab: 4.6.7\n",
+      "\n"
      ]
     }
    ],
